@@ -55,6 +55,12 @@ This comparison provides a numerical consistency check, demonstrating that the s
 - **QE_XC:** Exchange-correlation energy obtained from the Quantum ESPRESSO SCF calculation.
 - **wrt:** With respect to.
 
+### Example Files
+
+Two example input files are provided in the `example` directory. These files were generated from an SCF calculation of **graphene using the BLYP exchange-correlation functional**.
+
+They can be used to test the program and reproduce the example exchange and correlation energy results.
+
 ### Author
 
 **Ashkan Shekaari, Ph.D.**
