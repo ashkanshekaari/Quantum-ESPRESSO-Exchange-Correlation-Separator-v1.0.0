@@ -2,6 +2,8 @@
 
 A computational analysis tool designed to extract and separate the exchange and correlation contributions to the exchange-correlation energy from Quantum ESPRESSO calculations.
 
+[![https://doi.org/10.5281/zenodo.25293242](https://doi.org/10.5281/zenodo.25293242.svg)](https://doi.org/10.5281/zenodo.25293242)
+
 **Version:** 1.0.0  
 **Developer:** Ashkan Shekaari  
 **ORCID:** [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)  
